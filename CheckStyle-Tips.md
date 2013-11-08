@@ -9,7 +9,7 @@ There are going to be occasions when a CheckStyle violation should be ignored. T
 [ Very Long Line ]  
 // CHECKSTYLE:LineLength:ON
 
-2. Single Comment affecting N-number of lines
+2. Single Comment affecting N-number of lines  
 // CHECKSTYLE IGNORE LineLength FOR NEXT 2 LINES  
 [ Very Long Line ]  
 [ Very Long Line ]  

@@ -2,4 +2,4 @@ Here we hope to provide all the materials required to create a project that conf
 
 Under the [Maven](../1.-Maven) section you will find information on how to structure your project as well as additional tools to facilitate it's creation and maintenance. Several examples are provided to make it as clear as possible.
 
-Other topics like naming conventions, how to add new Karaf Features, how to configure the correct license for your project among other things can also be found here.
+Other topics like naming conventions, how to add new Karaf Features, how to configure the correct license for your project among other things can also be found on this wiki.
